@@ -28,7 +28,7 @@ Three projects built on synthetic data I made to look like a branch network, wit
 | --- | --- | --- |
 | [Branch activation performance](https://github.com/mohamed-yahya2/data-analytics-portfolio/tree/main/project-1-branch-activation) | Which branches miss their monthly activation target, and does counter wait time explain it? | Excel |
 | [Customer complaints in SQL](https://github.com/mohamed-yahya2/data-analytics-portfolio/tree/main/project-2-complaints-sql) | Which complaints come up most, which take longest to fix, and which branches need help first? | SQL (SQLite) |
-| [Cleaning a messy customer export](https://github.com/mohamed-yahya2/data-analytics-portfolio/tree/main/project-3-data-cleaning) | How do you turn a CRM export with duplicates, mixed formats and missing values into an analysis-ready file? | Excel |
+| [Cleaning a messy customer export](https://github.com/mohamed-yahya2/data-analytics-portfolio/tree/main/project-3-data-cleaning) | How do you turn a CRM export with duplicates, mixed formats and missing values into an analysis-ready file? | Python |
 
 All three live in my [data analytics portfolio](https://github.com/mohamed-yahya2/data-analytics-portfolio), each folder with its own README.
 
